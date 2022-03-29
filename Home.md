@@ -12,15 +12,15 @@
 - [[Helicinidae|Helicinidae]]
 - [[Helicodiscidae|Helicodiscidae]]
 - [[Polygyridae|Polygyridae]]
-- Pristilomatidae
-- Punctidae
-- Pupillidae
-- Spiraxidae
-- Strobilopsidae
-- Succineidae
-- Truncatellinidae
-- Valloniidae
-- Zachrysiidae
+- [[Pristilomatidae|]]
+- [[Punctidae|]]
+- [[Pupillidae|]]
+- [[Spiraxidae|]]
+- [[Strobilopsidae|]]
+- [[Succineidae|]]
+- [[Truncatellinidae|]]
+- [[Valloniidae|]]
+- [[Zachrysiidae|]]
 
 ### Freshwater Snails
 - Amnicolidae
