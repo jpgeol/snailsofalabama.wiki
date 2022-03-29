@@ -2,4 +2,4 @@
 
 ### Genus 
 - Subulina
-  - S. octana (Minature Awlsnail)
+  - [[S. octana (Minature Awlsnail)|S. octana]]
