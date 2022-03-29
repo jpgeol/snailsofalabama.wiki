@@ -16,7 +16,7 @@
 - G. tappaniana (White Snaggletooth)
 
 ##### Pupisoma
-- P. dioscoricola (Yam Babbody Snail)
+- P. dioscoricola (Yam Babybody Snail)
 - P. macneilli (Gulf Babybody)
 
 ##### Pupoides
