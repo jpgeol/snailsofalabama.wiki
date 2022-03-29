@@ -5,9 +5,9 @@
 - [[Bulimulidae|Bulimulidae]]
 - [[Cochlicopidae|Cochlicopidae]]
 - [[Discidae|Discidae]]
-- Ellobiidae
-- Gastrodontidae
-- Haplotrematidae
+- [[Ellobiidae|Ellobiidae]]
+- [[Gastrodontidae|Gastrodontidae]]
+- [[Haplotrematidae|Haplotrematidae]]
 - Helicarionidae
 - Helicinidae
 - Helicodiscidae
