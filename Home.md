@@ -2,7 +2,7 @@
 
 ### Land Snails
 - [[Achatinidae|Achatinidae]]
-- Bulimulidae
+- [[Bulimulidae|Bulimulidae]]
 - Cochlicopidae
 - Discidae
 - Ellobiidae
