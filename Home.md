@@ -23,19 +23,19 @@
 - [[Zachrysiidae|]]
 
 ### Freshwater Snails
-- Amnicolidae
-- Ampullariidae
-- Cochliopidae
-- Fontigentidae
-- Hydrobiidae
-- Lithoglyphidae
-- Lymnaeidae
-- Neritinidae
-- Physidae
-- Planorbidae
-- Pleuroceridae
-- Pomatiopsidae
-- Thiaridae
-- Valvatidae
-- Viviparidae
+- [[Amnicolidae|]]
+- [[Ampullariidae|]]
+- [[Cochliopidae|]]
+- [[Fontigentidae|]]
+- [[Hydrobiidae|]]
+- [[Lithoglyphidae|]]
+- [[Lymnaeidae|]]
+- [[Neritinidae|]]
+- [[Physidae|]]
+- [[Planorbidae|]]
+- [[Pleuroceridae|]]
+- [[Pomatiopsidae|]]
+- [[Thiaridae|]]
+- [[Valvatidae|]]
+- [[Viviparidae|]]
 
