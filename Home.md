@@ -3,8 +3,8 @@
 ### Land Snails
 - [[Achatinidae|Achatinidae]]
 - [[Bulimulidae|Bulimulidae]]
-- Cochlicopidae
-- Discidae
+- [[Cochlicopidae|Cochlicopidae||
+- [[Discidae|Discidae]]
 - Ellobiidae
 - Gastrodontidae
 - Haplotrematidae
