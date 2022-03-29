@@ -8,10 +8,10 @@
 - [[Ellobiidae|Ellobiidae]]
 - [[Gastrodontidae|Gastrodontidae]]
 - [[Haplotrematidae|Haplotrematidae]]
-- Helicarionidae
-- Helicinidae
-- Helicodiscidae
-- Polygyridae
+- [[Helicarionidae|Helicarionidae]]
+- [[Helicinidae|Helicinidae]]
+- [[Helicodiscidae|Helicodiscidae]]
+- [[Polygyridae|Polygyridae]]
 - Pristilomatidae
 - Punctidae
 - Pupillidae
