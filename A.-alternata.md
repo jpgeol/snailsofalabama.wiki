@@ -2,7 +2,6 @@
 ### *Anguispira alternata* (Say, 187)
 [[iNaturalist|https://www.inaturalist.org/taxa/213611-Anguispira-alternata]] | [[Molluscabase|https://molluscabase.org/aphia.php?p=taxdetails&id=1351970]] <BR>
 Observed? [Y]  |  Collected? [Y]  
-
 &nbsp;
 
 ---
