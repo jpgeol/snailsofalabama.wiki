@@ -1,7 +1,7 @@
 ## **Flamed Tigersnail**
 ### *Anguispira alternata* (Say, 187)
 [[iNaturalist|https://www.inaturalist.org/taxa/213611-Anguispira-alternata]] | [[Molluscabase|https://molluscabase.org/aphia.php?p=taxdetails&id=1351970]] <BR>
-Observed? [Y]  |  Collected? [Y]  
+Observed? [Y]   |   Collected? [Y]  
 &nbsp;
 
 ---
@@ -14,7 +14,7 @@ Shell shape, size, number of whorls, and coloration. <BR>
 
 ---
 ### **Distribution & Habitat**
-woodlands, trees in warm and wet weather. Active at night, dormant in winter. Has a diet of fungi, rotting wood (AMS Workbook).
+woodlands, trees in warm and wet weather. Active at night, dormant in winter. Has a diet of fungi, rotting wood<sup>1</sup>.
 
 
 ##### **Map**
@@ -47,3 +47,4 @@ Least concern <br>
 
 ---
 ### **References**
+[1] AMS Workbook
