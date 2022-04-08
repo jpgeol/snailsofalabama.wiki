@@ -2,7 +2,7 @@
 
 ### *Somatogyrus strengi* (Pilsbry & Walker, 1906)
 [[iNaturalist|https://www.inaturalist.org/taxa/112833-Somatogyrus-strengi]] | [[Molluscabase|https://molluscabase.org/aphia.php?p=taxdetails&id=1339664]] | [[IUCN|https://www.iucnredlist.org/species/20368/9192262]] __Critically Endangered__ <BR>
-Observed? []  |  Collected? []  
+Observed? [N]  |  Collected? [N]  
 
 &nbsp;
 
