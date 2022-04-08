@@ -23,7 +23,7 @@ Aperature Diameter: 4 mm <BR>
 
 ---
 ### **Distribution & Habitat**
-Muscle SHoals, Shoal creek in Lauderdale County and the Tennessee River<SUP>1,2</SUP> <BR>
+Muscle Shoals, Shoal creek in Lauderdale County and the Tennessee River<SUP>1,2</SUP> <BR>
 Sequatchie River, TN<SUP>1</SUP>
 
 ##### **Type Locality**
