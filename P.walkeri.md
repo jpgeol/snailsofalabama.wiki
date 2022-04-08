@@ -38,8 +38,8 @@ Sequatchie River, TN<SUP>1</SUP>
 
 ---
 ### **Conservation**
-Least concern <br>
-[[IUCN|]] | [[NatureServe|]]
+Vulnerable <br>
+[[IUCN|https://www.iucnredlist.org/species/17705/7369309]] | [[NatureServe|]]
 
 
 &nbsp;
