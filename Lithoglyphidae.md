@@ -29,6 +29,6 @@
 - S. pygmaeus (Pygmy Pebblesnail)
 - S. quadratus (Quadrate Pebblesnail)
 - S. sargenti (Mud Pebblesnail)
-- S. strengi (Rolling Pebblesnail)
+- [[S. strengi (Rolling Pebblesnail)|S.strengi]]
 - S. substriatus (Choctaw Pebblesnail)
 - S. walkerianus (Gulf Coast Pebblesnail)
