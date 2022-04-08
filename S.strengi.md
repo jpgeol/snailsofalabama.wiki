@@ -52,5 +52,5 @@ Named for a "Mr. Streng" of Grand Rapids, MI who was interested in conchology fo
 
 ---
 ### **References**
-[1] https://www.biodiversitylibrary.org/page/27052120#page/121/mode/1up
+[1] [[Walker, B. (1906). New and little known species of Amnicolidae. The Nautilus. 19(9): 97-100, pl. 5, figs. 1-7; 19(10): 114-117, pl. 5, figs. 8-18.|https://www.biodiversitylibrary.org/page/27052120#page/121/mode/1up]]
 [2] [[Alabama Wildlife Volume 5|https://books.google.com/books?hl=en&lr=&id=KV4mDwAAQBAJ&oi=fnd&pg=PR4&dq=%22Somatogyrus+strengi%22&ots=qw_OTxVNNt&sig=EZIYYz1F16PVxL8aXQzUMbkuFuU#v=onepage&q=%22Somatogyrus%20strengi%22&f=false]]
