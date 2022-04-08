@@ -19,7 +19,7 @@
 
 ##### Inflectarius
 - I. approximans (Tight-gapped Shagreen)
-- I. downieanus (Dwarf Globelet Snail)
+- [[I. downieanus (Dwarf Globelet Snail)|I.downieanus]]
 - I. inflectus (Shagreen)
 - I. rugeli (Deep-tooth Shagreen)
 - I. smithii (Alabama Shagreen)
